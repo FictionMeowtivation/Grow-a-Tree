@@ -183,6 +183,13 @@ Each bug in this section is 400 experience points the first time it is collected
 
 ![Orchard Orbweaver Spider image](Images/Orchard%20Orbweaver%20Spider.png)
 
+#### Rosy Maple Moth
+
+- Page: 6
+- Color: yellow
+
+![Rosy Maple Moth image](Images/Rosy%20Maple%20Moth.png)
+
 #### Spotted Lanternfly
 
 - Page: 7
@@ -222,13 +229,6 @@ Each bug in this section is 800 experience points the first time it is collected
 - Color: blue, black
 
 ![Blue Morpho Butterfly image](Images/Blue%20Morpho%20Butterfly.png)
-
-#### Rosy Maple Moth
-
-- Page: 6
-- Color: yellow
-
-![Rosy Maple Moth image](Images/Rosy%20Maple%20Moth.png)
 
 #### Luna Moth
 
@@ -271,3 +271,14 @@ The below bugs are only available by capturing a rotten apple during apple drops
 ![Stink Bug image](Images/Stink%20Bug.png)
 
 ---
+
+## Shiny Bugs
+
+
+#### Normal Rosy Maple Moth
+
+![Normal Rosy Maple Moth image](Images/Rosy%20Maple%20Moth%20-%20Normal%20Banner.png)
+
+### Shiny Rosy Maple Moth
+
+![Shiny Rosy Maple Moth Image](Images/Rosy%20Maple%20Moth%20-%20Shiny%20Banner.png)
