@@ -223,6 +223,13 @@ Each bug in this section is 400 experience points the first time it is collected
 
 ![Zebra Longwing Butterfly image](Images/Zebra%20Longwing%20Butterfly.png)
 
+#### Zebra Spider
+
+- Page: 7
+- Color: orange, black
+
+![Zebra Spider images](Images/Zebra%20Spider.png)
+
 ---
 
 ### 80 :coin:
