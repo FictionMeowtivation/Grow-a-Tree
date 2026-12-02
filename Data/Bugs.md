@@ -190,6 +190,12 @@ Each bug in this section is 400 experience points the first time it is collected
 
 ![Rosy Maple Moth image](Images/Rosy%20Maple%20Moth.png)
 
+#### Silkworm Moth
+
+- Page: 7
+- Color: yellow
+![Silkworm Moth image](Images/Silkworm%20Moth.png)
+
 #### Spotted Lanternfly
 
 - Page: 7
@@ -241,7 +247,11 @@ Each bug in this section is 800 experience points the first time it is collected
 
 ## Rotten Apple Only
 
-The below bugs are only available by capturing a rotten apple during apple drops. Unlike :star: apples, rotten apples are indistinguishable from ordinary apples.
+The below bugs are only available by catching a rotten apple during apple drops. Unlike :star: apples, rotten apples are indistinguishable from ordinary apples.
+
+Rotten apples are extremely rare. Taking a wild guess without any backing data, they appear to occur in under 5% of all the apples caught.
+
+It is uncertain if a rotten apple containing an already-collected bug will appear again. 
 
 #### Ant
 
@@ -263,6 +273,12 @@ The below bugs are only available by capturing a rotten apple during apple drops
 
 ![Grasshopper image](Images/Grasshopper.png)
 
+#### Ladybug
+- Page: 1
+- Color: red, black
+
+![Ladybug image](Images/Ladybug.png)
+
 ##### Stink Bug
 
 - Page: 2
@@ -274,6 +290,7 @@ The below bugs are only available by capturing a rotten apple during apple drops
 
 ## Shiny Bugs
 
+At time of this writing the author has captured a total of 615 bugs, of which 17 are shiny. Collecting the sticker of a shiny bug increases the XP and :coin: reward.
 
 #### Normal Rosy Maple Moth
 
