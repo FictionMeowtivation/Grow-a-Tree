@@ -279,6 +279,13 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 
 ![Ladybug image](Images/Ladybug.png)
 
+#### Stag Beetle
+
+- Page: 2
+- Color: orange, black
+
+![Stage Beetle image](Images/Stag%20Beetle.png)
+
 #### Stink Bug
 
 - Page: 2
