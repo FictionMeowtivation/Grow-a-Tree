@@ -1,5 +1,5 @@
 # Bugs
-Grow-a-Tree had 40 collectible arthropods as of 22-11-2026. 
+Grow-a-Tree had 40 collectible arthropods as of 2026-12-02. 
 
 **IMPORTANT:** This list is incomplete, as I am re-playing the game to collect data. 
 
@@ -86,7 +86,7 @@ Each bug in this section is 160 experience points the first time it is collected
 
 ![Common Buckeye Butterfly image](Images/Common%20Buckeye%20Butterfly.png)
 
-##### Cucumber Beetle
+#### Cucumber Beetle
 
 - Page: 4
 - Color: yellow, black
@@ -279,7 +279,7 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 
 ![Ladybug image](Images/Ladybug.png)
 
-##### Stink Bug
+#### Stink Bug
 
 - Page: 2
 - Color: green, orange
@@ -292,7 +292,7 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 
 At time of this writing the author has captured a total of 615 bugs, of which 17 are shiny. Collecting the sticker of a shiny bug increases the XP and :coin: reward.
 
-#### Normal Rosy Maple Moth
+### Normal Rosy Maple Moth
 
 ![Normal Rosy Maple Moth image](Images/Rosy%20Maple%20Moth%20-%20Normal%20Banner.png)
 
