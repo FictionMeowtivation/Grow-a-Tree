@@ -18,9 +18,10 @@ The below bugs are captured by the butterfly net. Categories `Uncommon`, `Rare`,
 
 ![Settings bug-messages image](Images/Settings%20-%20bug-messages.png)
 
+The first time a bug is collected, it is only worth [Experience Points](Profile.md#Experience%20Points) (XP) unless it is a [Shiny bug](#Shiny%20Bugs) which awards both XP and [Coins](Composter.md#Coins) (indicated by :coin:) . Each subsequent time it is collected, it is worth both :coin: and XP.
 ### Common
 
-Each bug in this section is worh 80 experience points the first time it is collected, and worth 8 :coin: & 40 experience points each time it is collected thereafter.
+Each bug in this section is worth 80 experience points the first time it is collected, and worth 8 :coin: & 40 experience points each time it is collected thereafter.
 
 #### Aphid
 
@@ -251,9 +252,9 @@ Each bug in this section is worth 800 experience points the first time it is col
 
 ---
 
-## Rotten Apple Only
+## Found in Rotten Apples
 
-The below bugs are only available by catching a rotten apple during apple drops. Unlike :star: apples, rotten apples are indistinguishable from ordinary apples.
+The below bugs are only available by catching a rotten apple during [Apple Drops](Apple%20Drops.md). Unlike :star: apples, rotten apples are indistinguishable from ordinary apples.
 
 Rotten apples are extremely rare. Taking a wild guess without any backing data, they appear to occur in under 5% of all the apples caught.
 
