@@ -1,5 +1,8 @@
 # Bugs
-Grow-a-Tree had 40 collectible arthropods as of 2026-12-02. 
+
+---
+
+Grow-a-Tree has 40 collectible arthropods as of 2026-12-02. 
 
 **IMPORTANT:** This list is incomplete, as I am re-playing the game to collect data. 
 
@@ -7,15 +10,17 @@ Color can list one or more comma-separated values from *red*, *orange*, *yellow*
 
 Some data is based on this [Reddit](https://www.reddit.com/r/bored/comments/12bfe5f/grow_a_tree_discord_community_server/) thread.
 
-
-
 ---
+
 ## Captured by Net
 
-The below bugs are captured by the butterfly net.
-### 8 :coin:
+The below bugs are captured by the butterfly net. Categories `Uncommon`, `Rare`, and `Legendary` are captured from [`/settings bug-messages`](Settings.md#bug-messages) command. `Common` category is unofficial.
 
-Each bug in this section is 80 experience points the first time it is collected, and worth 8 :coin: & 40 experience points each time it is collected thereafter.
+![Settings bug-messages image](Images/Settings%20-%20bug-messages.png)
+
+### Common
+
+Each bug in this section is worh 80 experience points the first time it is collected, and worth 8 :coin: & 40 experience points each time it is collected thereafter.
 
 #### Aphid
 
@@ -73,11 +78,9 @@ Each bug in this section is 80 experience points the first time it is collected,
 
 ![Oak Treehopper image](Images/Oak%20Treehopper.png)
 
----
+### Uncommon
 
-### 16 :coin:
-
-Each bug in this section is 160 experience points the first time it is collected, and worth 16 :coin: & 80 experience points each time it is collected thereafter.
+Each bug in this section is worth 160 experience points the first time it is collected, and worth 16 :coin: & 80 experience points each time it is collected thereafter.
 
 #### Common Buckeye Butterfly
 
@@ -135,11 +138,9 @@ Each bug in this section is 160 experience points the first time it is collected
 
 ![Whitefly image](Images/Whitefly.png)
 
----
+### Rare
 
-### 40 :coin:
-
-Each bug in this section is 400 experience points the first time it is collected, and worth 40 :coin: & 200 experience points each time it is collected thereafter.
+Each bug in this section is worth 400 experience points the first time it is collected, and worth 40 :coin: & 200 experience points each time it is collected thereafter.
 
 #### Bagworm Moth
 
@@ -230,11 +231,9 @@ Each bug in this section is 400 experience points the first time it is collected
 
 ![Zebra Spider images](Images/Zebra%20Spider.png)
 
----
+### Legendary
 
-### 80 :coin:
-
-Each bug in this section is 800 experience points the first time it is collected, and worth 80 :coin: & 400 experience points each time it is collected thereafter.
+Each bug in this section is worth 800 experience points the first time it is collected, and worth 80 :coin: & 400 experience points each time it is collected thereafter.
 
 #### Blue Morpho Butterfly
 
@@ -305,6 +304,8 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 ## Shiny Bugs
 
 At time of this writing the author has captured a total of 615 bugs, of which 17 are shiny. Collecting the sticker of a shiny bug increases the XP and :coin: reward.
+
+The "shiny" image differs from the normal image by the small "lens flare" image by the wing. The difference in rendering the colors are from running the game on two different browsers.
 
 ### Normal Rosy Maple Moth
 
