@@ -134,7 +134,7 @@ Each bug in this section is worth 160 experience points the first time it is col
 
 #### Whitefly
 
-- Page: 4
+- Page: 6
 - Color: yellow
 
 ![Whitefly image](Images/Whitefly.png)
@@ -273,6 +273,10 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 
 ![Fruit Fly image](Images/Fruit%20Fly.png)
 
+#### Giant Blue Mantis
+
+- Page: 1
+- Color: blue, green
 #### Grasshopper
 
 - Page 1

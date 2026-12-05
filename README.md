@@ -6,7 +6,10 @@ This knowledge base documents collectible insects, sticker-book locations, captu
 
 ## Guides
 
-- [**Collectible Bugs**](Data/Bugs.md) — Insects organized by coin (:coin:) value, with images and collection information.
+- [**Collectible Bugs**](Data/Bugs.md) - Bugs organized by coin (:coin:) value, with images and collection information.
+- [`/sticker-book`](Data/Sticker-Book.md)
+command - Shows count of _different types_ of bugs collected.
+- [`/settings`] command - Adjust notification message visibility.
 
 ## About This Project
 
@@ -14,7 +17,7 @@ This repository is maintained by [FictionMeowtivation](https://github.com/Fictio
 
 The knowledge base is a work in progress. Some information may be incomplete or provisional.
 
-Grow-a-Tree updates gameplay and elements over time. This information is as captured as of 22-11-2026.
+Grow-a-Tree updates gameplay and elements over time. This information is as captured as of 2026-12-05.
 
 ## Disclaimer and Credits
 
