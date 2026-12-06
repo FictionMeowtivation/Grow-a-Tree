@@ -19,6 +19,11 @@ Halloween
 
 ![Halloween tree image](Images/Tree%20-%20Halloween.png)
 
+
+#### Winter
+
+![Winter tree image](Images/Tree%20-%20Winter.png)
+
 #### Christmas
 
 ![Christmas tree image](Images/Tree%20-%20Christmas.png)
@@ -47,7 +52,7 @@ At time of this writing, stamps are awarded for watering the tree for the follow
 
 #### Your Stamps
 
-They are displayed on the second page of the user's [`/profile`](Profile.md) output.
+Stamps are displayed on the second page of the user's [`/profile`](Profile.md) output.
 
 ![Your Stamps Profile Page 2 image](Images/Command%20-%20Profile%20pg%202.png)
 

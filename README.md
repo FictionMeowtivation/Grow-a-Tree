@@ -4,12 +4,23 @@ An unofficial, player-maintained reference for [Grow-a-Tree](https://growatree.a
 
 This knowledge base documents collectible insects, sticker-book locations, capture methods, colors, and rewards. Information is gathered through gameplay and community contributions.
 
+---
+
 ## Guides
 
 - [**Collectible Bugs**](Data/Bugs.md) - Bugs organized by coin (:coin:) value, with images and collection information.
+- [Seasonal Events](Seasonal%20Events.md) - Different UI changes for each season and holiday.
+
+---
+
+## Commands
+
+- [`/profile`](Profile.md) command - Show user's game status overview.
+- [`/settings`](Settings.md) command - Adjust notification message visibility.
 - [`/sticker-book`](Data/Sticker-Book.md)
 command - Shows count of _different types_ of bugs collected.
-- [`/settings`] command - Adjust notification message visibility.
+
+---
 
 ## About This Project
 
@@ -17,7 +28,11 @@ This repository is maintained by [FictionMeowtivation](https://github.com/Fictio
 
 The knowledge base is a work in progress. Some information may be incomplete or provisional.
 
-Grow-a-Tree updates gameplay and elements over time. This information is as captured as of 2026-12-05.
+Grow-a-Tree updates gameplay and elements over time. This information is as captured as last commit on GitHub:
+
+[`https://github.com/FictionMeowtivation/Grow-a-Tree`](https://github.com/FictionMeowtivation/Grow-a-Tree)
+
+---
 
 ## Disclaimer and Credits
 
