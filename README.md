@@ -28,7 +28,7 @@ This repository is maintained by [FictionMeowtivation](https://github.com/Fictio
 
 The knowledge base is a work in progress. Some information may be incomplete or provisional.
 
-Grow-a-Tree updates gameplay and elements over time. This information is as captured as last commit on GitHub:
+Grow-a-Tree updates gameplay and elements over time. This information is as captured on the date of the last commit on GitHub:
 
 [`https://github.com/FictionMeowtivation/Grow-a-Tree`](https://github.com/FictionMeowtivation/Grow-a-Tree)
 
