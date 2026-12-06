@@ -5,7 +5,9 @@ The `/settings`slash command controls how spammy the UI is. By default, it displ
 - [Apple](Catching%20Apples.md) caught
 - [Level](Profile.md) earned
 
-![Level Up Message image](Images/Message%20-%20Level%20Up.png)
+After each change, the UI will display the changed settings:
+
+![Settings changed output image](Images/Settings%20changed%20Output.png)
 
 ---
 
@@ -29,15 +31,31 @@ Without setting [`/settings fruit-messages`](#fruit-messages)  `enabled False` y
 
 ## fruit-messages
 
+![Settings fruit-messages control image](Images/Settings%20-%20fruit-messages.png)
+
+Controls whether or not you see your status after an [Apple Drop](Catching%20Apples.md).
+
+![Message after Apple Drop image](Images/Message%20-%20Apple%20Drop.png)
 
 ---
 
 ## xp-messages
 
+![[Settings - xp-messages.png.png]]
+
+Controls whether or not you are informed when you advance to the next level.
+
+![Level Up Message image](Images/Message%20-%20Level%20Up.png)
+
 ---
 
 ## view
 
+![Settings view command image](Images/Settings%20view%20Command.png)
+
+View you current settings.
+
+![Settings view Output. image](Images/Settings%20view%20Output.png)
 
 ---
 
