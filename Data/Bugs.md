@@ -250,6 +250,13 @@ Each bug in this section is worth 800 experience points the first time it is col
 
 ![Luna Moth Image](Images/Luna%20Moth.png)
 
+#### Violet Beetle
+
+- Page: 7
+- Color: violet, indigo
+
+![Violet Beetle image](Images/Violet%20Beetle.png)
+
 ---
 
 ## Found in Rotten Apples

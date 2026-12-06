@@ -96,7 +96,7 @@ Left and right refer to each individual page. Positions come from the screenshot
 
 - Upper left: [Zebra Spider](Bugs.md#zebra%20spider) (Rare)
 - Upper right: [Springtail](Bugs.md#springtail) (Uncommon)
-- Middle right: ???
+- Middle right: [Violet Beetle](Bugs.md#Violet%20Beetle) (Legendary)
 - Lower left: [Silkworm Moth](Bugs.md#silkworm%20moth) (Rare)
 - Middle left: [Spotted Lanternfly](Bugs.md#spotted%20lanternfly) (Rare)
 
