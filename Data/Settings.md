@@ -1,4 +1,11 @@
-# Settings
+# `/settings` Command
+
+The `/settings`slash command controls how spammy the UI is. By default, it displays a user-visible only message each
+- [Bug](Bugs.md) collected
+- [Apple](Catching%20Apples.md) caught
+- [Level](Profile.md) earned
+
+![Level Up Message image](Images/Message%20-%20Level%20Up.png)
 
 ---
 

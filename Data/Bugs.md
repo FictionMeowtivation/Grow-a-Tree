@@ -2,7 +2,7 @@
 
 ---
 
-Grow-a-Tree has 40 collectible arthropods as of 2026-12-02. 
+Grow-a-Tree has 40 collectible arthropods as of 2026-12-06. 
 
 **IMPORTANT:** This list is incomplete, as I am re-playing the game to collect data. 
 
@@ -258,7 +258,7 @@ The below bugs are only available by catching a rotten apple during [Apple Drops
 
 Rotten apples are extremely rare. Taking a wild guess without any backing data, they appear to occur in under 5% of all the apples caught.
 
-It is uncertain if a rotten apple containing an already-collected bug will appear again. 
+Rotten apples, and the bugs they contain, do not contribute any :coin: or XP.
 
 #### Ant
 
@@ -277,6 +277,9 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 
 - Page: 1
 - Color: blue, green
+
+![Giant Blue Mantis image](Images/Giant%20Blue%20Mantis.png)
+
 #### Grasshopper
 
 - Page 1
@@ -286,9 +289,16 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 
 #### Ladybug
 - Page: 1
-- Color: red, black
+- Color: red
 
 ![Ladybug image](Images/Ladybug.png)
+
+#### Mantis
+
+- Page: 3
+- Color: green
+
+![Mantis image](Images/Mantis.png)
 
 #### Stag Beetle
 
@@ -300,7 +310,7 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 #### Stink Bug
 
 - Page: 2
-- Color: green, orange
+- Color: green
 
 ![Stink Bug image](Images/Stink%20Bug.png)
 
@@ -310,12 +320,16 @@ It is uncertain if a rotten apple containing an already-collected bug will appea
 
 At time of this writing the author has captured a total of 615 bugs, of which 17 are shiny. Collecting the sticker of a shiny bug increases the XP and :coin: reward.
 
-The "shiny" image differs from the normal image by the small "lens flare" image by the wing. The difference in rendering the colors are from running the game on two different browsers.
+The Rosy Maple Moth "shiny" image differs from the normal image by the small "lens flare" image by the wing. The difference in rendering the colors are from running the game on two different browsers.
 
-### Normal Rosy Maple Moth
+Normal Rosy Maple Moth
 
 ![Normal Rosy Maple Moth image](Images/Rosy%20Maple%20Moth%20-%20Normal%20Banner.png)
 
-### Shiny Rosy Maple Moth
+Shiny Rosy Maple Moth
 
 ![Shiny Rosy Maple Moth Image](Images/Rosy%20Maple%20Moth%20-%20Shiny%20Banner.png)
+
+The lens flare effect can be difficult to spot. Clicking on the [sticker book](Sticker-Book.md) page containing the bug will show the larger image. The lens flare(s) will be animated in this larger image; it will fade in and out.
+
+---

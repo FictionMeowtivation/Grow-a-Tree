@@ -1,8 +1,10 @@
-# `/Sticker-Book` Command
+# `/sticker-book` Command
+
+The `/sticker-book` slash command displays ***any*** user's bug sticker collection.
 
 ## Parameters
 
-The `/Sticker-Book` command has two optional parameters:
+This command has two optional parameters:
 
 ### `user username`
 
@@ -55,7 +57,7 @@ Left and right refer to each individual page. Positions come from the screenshot
 - Upper left: [Walking Leaf](Bugs.md#walking-leaf) (Rare)
 - Upper right: [Dragonfly](Bugs.md#dragonfly) (Uncommon)
 - Middle right: [Wasp](Bugs.md#wasp) (Uncommon)
-- Lower right: Green Mantis(?)
+- Lower right: [Mantis](Bugs.md#Mantis) (Rotten Apple only)
 - Lower left: [Tiger Swallowtail Butterfly](Bugs.md#tiger-swallowtail-butterfly) (Rare)
 
 ### Page 4-5
