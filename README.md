@@ -9,14 +9,14 @@ This knowledge base documents collectible insects, sticker-book locations, captu
 ## Guides
 
 - [**Collectible Bugs**](Data/Bugs.md) - Bugs organized by coin (:coin:) value, with images and collection information.
-- [Seasonal Events](Seasonal%20Events.md) - Different UI changes for each season and holiday.
+- [Seasonal Events](Data/Seasonal%20Events.md) - Different UI changes for each season and holiday.
 
 ---
 
 ## Commands
 
-- [`/profile`](Profile.md) command - Show user's game status overview.
-- [`/settings`](Settings.md) command - Adjust notification message visibility.
+- [`/profile`](Data/Profile.md) command - Show user's game status overview.
+- [`/settings`](Data/Settings.md) command - Adjust notification message visibility.
 - [`/sticker-book`](Data/Sticker-Book.md)
 command - Shows count of _different types_ of bugs collected.
 
